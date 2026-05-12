@@ -1,0 +1,18 @@
+import java.util.Scanner;
+
+class FractionSeries {
+    public static void main(String args[]) {
+        int n, i;
+        double sum = 0;
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter limit: ");
+        n = sc.nextInt();
+
+        for(i = 1; i <= n; i++) {
+            sum = sum + (double)i / (i + 1);
+        }
+
+        System.out.println("Sum = " + sum);
+    }
+}
